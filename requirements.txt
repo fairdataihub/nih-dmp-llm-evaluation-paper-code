@@ -18,5 +18,5 @@ python-dotenv==1.0.1
 rouge-score==0.1.2
 
 # Notebook environment (optional but useful)
-jupyterlab==4.2.5
+jupyterlab==4.5.11
 ipykernel==6.29.5
