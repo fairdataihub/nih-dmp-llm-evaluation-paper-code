@@ -12,7 +12,7 @@ seaborn==0.13.2
 openpyxl==3.1.5
 python-docx==1.1.0
 pypandoc==1.13
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 
 # NLP evaluation
 rouge-score==0.1.2
